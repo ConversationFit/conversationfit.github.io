@@ -3,17 +3,17 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>ConversationFit – privacy-first hearing support</title>
-  <meta name="description" content="ConversationFit is a small research project building a privacy-first mobile app that helps people get more out of their hearing aids in everyday conversations.">
+  <title>ConversationFit: real-life hearing data for a better hearing aid fitting</title>
+  <meta name="description" content="ConversationFit records everyday listening situations on the smartphone and makes them available for the next hearing aid fitting. All data stays on the device.">
   <meta name="robots" content="index, follow">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="alternate icon" href="favicon.svg">
   <link rel="stylesheet" href="style.css">
   <meta property="og:title" content="ConversationFit">
-  <meta property="og:description" content="A privacy-first mobile app for personalised hearing support in everyday conversations. In development.">
+  <meta property="og:description" content="Real-life hearing data for a better hearing aid fitting.">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://conversationfit.online-solution.org/">
-  <meta property="og:image" content="https://conversationfit.online-solution.org/assets/conversationfit.png">
+  <meta property="og:url" content="https://conversationfit.github.io/">
+  <meta property="og:image" content="https://conversationfit.github.io/assets/conversationfit.png">
   <meta name="twitter:card" content="summary_large_image">
 </head>
 <body>
@@ -29,15 +29,10 @@
     </header>
 
     <section class="hero" style="border-top: none; padding-top: 0; margin-top: 0;">
-      <h1>Hearing in conversation, simply better.</h1>
+      <h1>Real-life hearing data for a better hearing aid fitting.</h1>
       <p class="lead">
-        A small research project building a privacy-first mobile app that helps
-        people get more out of their hearing aids in everyday conversations.
+        Everyday listening situations as a basis for hearing aid fitting.
       </p>
-      <div class="status" aria-label="Project status">
-        <span class="dot" aria-hidden="true"></span>
-        In development &middot; public release in preparation
-      </div>
     </section>
 
     <figure class="hero-image">
@@ -45,27 +40,55 @@
     </figure>
 
     <section>
-      <h2>What we are working on</h2>
+      <h2>Background</h2>
       <p>
-        Many situations remain difficult for hearing aid users even after a careful
-        fitting: noisy restaurants, lively group conversations, calls in busy places.
-        ConversationFit explores how a privacy-respecting smartphone app can help
-        people fine-tune their devices for the situations that matter most to them,
-        without sending personal audio to the cloud.
+        Hearing aids are usually fitted under quiet conditions. Difficulties in
+        understanding speech, however, arise in everyday situations with background
+        noise, which are not available to the audiologist during a fitting session.
       </p>
       <p>
-        The project runs over the funded development period and concludes with a
-        working prototype, an open source code release and a public project report.
+        ConversationFit records these situations on the smartphone and makes them
+        available for the next hearing aid fitting.
       </p>
+    </section>
+
+    <section>
+      <h2>How it works</h2>
+      <ol class="steps">
+        <li>
+          <h3>Record</h3>
+          <p>Recording is started before a conversation. Moments in which something
+          has to be repeated are saved automatically or manually with one tap.</p>
+        </li>
+        <li>
+          <h3>Replay</h3>
+          <p>Each saved moment can be replayed together with its transcript and the
+          ambient sound level.</p>
+        </li>
+        <li>
+          <h3>Hearing aid fitting</h3>
+          <p>The app shows in which situations and frequency ranges speech
+          is lost. The results can be presented to the audiologist at the next
+          hearing aid fitting.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>Privacy</h2>
+      <ul class="points">
+        <li><strong>Local processing</strong><span>All data remains on the device</span></li>
+        <li><strong>User control</strong><span>Saved moments can be replayed or deleted at any time</span></li>
+        <li><strong>No account</strong><span>No registration required</span></li>
+      </ul>
+      <p class="audience">For people with hearing aids and their audiologists.</p>
     </section>
 
     <section>
       <h2>Open source</h2>
       <p>
-        The complete source code of the prototype will be released under a permissive
-        open source licence at the end of the funding period. A placeholder page is
-        already reserved at <a href="/code/">/code/</a> and will later point to the
-        public repository.
+        The source code is published under the MIT licence at
+        <a href="https://github.com/ConversationFit/ConversationFit">github.com/ConversationFit/ConversationFit</a>.
       </p>
     </section>
 
@@ -80,40 +103,11 @@
         carried out by Open Solutions Lab.
       </p>
       <div class="logos" aria-label="Funder logos">
-        <!--
-          LOGO PUBLISHING POLICY
-          The BMFTR Foerderlogo MUST NOT be displayed publicly until written
-          approval has been obtained from
-            - the Projekttraeger (administrative + technical contacts), AND
-            - publikationen@bmftr.bund.de (>= 5 working days lead time,
-              per Corporate Design Manual "Fremdpublikationen").
-
-          Until that approval is in hand, the live page shows only a textual
-          placeholder. The official logo asset is already in
-          assets/bmftr-foerderlogo-en.svg and the markup is preserved in the
-          commented block below so it can be enabled in a single edit once
-          clearance is received.
-
-          The Prototype Fund logo (assets/prototypefund-logo.svg) is optional
-          per programme guidance and does not require this approval, so it
-          may remain visible.
-
-          TODO: replace the BMFTR placeholder with the commented <img> block
-                after written approval.
-        -->
-        <div class="logo-slot logo-slot--bmftr logo-slot--placeholder"
-             role="img"
-             aria-label="BMFTR Foerderlogo will be displayed here after publication approval">
-          BMFTR Foerderlogo<br>
-          <small>(to be displayed after approval)</small>
-        </div>
-        <!--
         <div class="logo-slot logo-slot--bmftr">
-          <img src="assets/bmftr-foerderlogo-en.svg"
+          <img src="assets/bmftr-foerderlogo-en.png"
                alt="With funding from the Federal Ministry of Research, Technology and Space"
-               width="320" height="240">
+               width="851" height="568">
         </div>
-        -->
         <div class="logo-slot logo-slot--ptf">
           <img src="assets/prototypefund-logo.svg"
                alt="Prototype Fund"
